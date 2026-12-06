@@ -1,0 +1,46 @@
+sample 1
+
+Input:
+5
+Asha 85 90
+Rahul 70 80
+Meena 55 95
+Vikram 90 60
+Zoya 60 75
+
+Output:
+ name  marks  attendance
+ Asha     85          90
+Rahul     70          80
+ Zoya     60          75
+Total eligible: 3
+
+sample 2
+
+Input:
+3
+Asha 50 90
+Rahul 70 60
+Meena 40 30
+
+Output:
+No Eligible Students
+
+sample 3
+
+Input:
+5
+Ravi 80 90
+Anil 80 85
+Zara 80 78
+Kiran 65 80
+Bina 90 99
+
+Output:
+ name  marks  attendance
+ Bina     90          99
+ Anil     80          85
+ Ravi     80          90
+ Zara     80          78
+Kiran     65          80
+Total eligible: 5

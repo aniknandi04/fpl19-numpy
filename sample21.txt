@@ -1,0 +1,37 @@
+sample 1
+
+Input:
+5
+Jan 1200.5
+Feb 950
+Mar 1430.75
+Apr 1100
+May 1320.25
+
+Output:
+Total sales: 6001.50
+Highest sales: Mar (1430.75)
+
+sample 2
+
+Input:
+4
+North 500
+South 800
+East 800
+West 300.5
+
+Output:
+Total sales: 2400.50
+Highest sales: South (800.00)
+
+sample 3
+
+Input:
+2
+A 0
+B 0
+
+Output:
+Total sales: 0.00
+Highest sales: A (0.00)
