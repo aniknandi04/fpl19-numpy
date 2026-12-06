@@ -1,6 +1,5 @@
 sample 1
 
-PS C:\Users\ANIK\OneDrive\Desktop\fpl19> python fpl19.py
 5
 10 20 30 40 50 
 Maximum: 50
@@ -14,7 +13,6 @@ PS C:\Users\ANIK\OneDrive\Desktop\fpl19>
 
 sample 2 
 
-PS C:\Users\ANIK\OneDrive\Desktop\fpl19> python fpl19.py
 6
 -4 0 7 -2 9 -10
 Maximum: 9
@@ -23,12 +21,11 @@ Mean: 0.0
 Elements at indices 1, 3, 5, ...: [  0  -2 -10]
 Array after adding 5: [ 1  5 12  3 14 -5]
 Mean of new array: 5.00
-PS C:\Users\ANIK\OneDrive\Desktop\fpl19> 
+
 
 
 sample 3
 
-PS C:\Users\ANIK\OneDrive\Desktop\fpl19> python fpl19.py
 2
 0 0 
 Maximum: 0
@@ -37,4 +34,3 @@ Mean: 0.0
 Elements at indices 1, 3, 5, ...: [0]
 Array after adding 5: [5 5]
 Mean of new array: 5.00
-PS C:\Users\ANIK\OneDrive\Desktop\fpl19> 
